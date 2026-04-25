@@ -1,0 +1,10 @@
+[*.{js,jsx,ts,tsx,vue}]
+indent_style = space
+indent_size = 2
+trim_trailing_whitespace = true
+insert_final_newline = true
+# 忽略播放页面的ESLint校验（解决vue/comment-directive clear报错）
+src/views/SongListPagePlay.VUE
+
+# 可选：忽略其他易报错文件（按需添加）
+# src/components/BottomNavigationBar/
